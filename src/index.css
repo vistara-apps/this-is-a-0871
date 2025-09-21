@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: hsl(210, 30%, 8%);
+    color: hsl(0, 0%, 95%);
+  }
+}
+
+@layer components {
+  .card {
+    background-color: hsl(220, 20%, 12%);
+    border: 1px solid hsl(220, 20%, 20%);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px hsla(220, 30%, 10%, 0.3);
+  }
+
+  .btn-primary {
+    background-color: hsl(220, 80%, 50%);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: hsl(220, 80%, 45%);
+    transform: translateY(-1px);
+  }
+
+  .btn-danger {
+    background-color: hsl(0, 80%, 50%);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .btn-danger:hover {
+    background-color: hsl(0, 80%, 45%);
+    transform: translateY(-1px);
+  }
+
+  .status-badge {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  .status-success {
+    background-color: hsl(120, 60%, 20%);
+    color: hsl(120, 60%, 70%);
+    border: 1px solid hsl(120, 60%, 30%);
+  }
+
+  .status-failed {
+    background-color: hsl(0, 80%, 20%);
+    color: hsl(0, 80%, 70%);
+    border: 1px solid hsl(0, 80%, 30%);
+  }
+
+  .status-deploying {
+    background-color: hsl(35, 90%, 20%);
+    color: hsl(35, 90%, 70%);
+    border: 1px solid hsl(35, 90%, 30%);
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  .status-rolled-back {
+    background-color: hsl(220, 30%, 20%);
+    color: hsl(220, 30%, 70%);
+    border: 1px solid hsl(220, 30%, 30%);
+  }
+}
